@@ -37,7 +37,7 @@
 |-------------|-------------|-----------------------|
 | orderId     | Integer     | Not Null, Primary Key |
 | productId   | Integer     | Not Null, Foreign Key |
-| quantity    | DateTime    | Not Null              |
+| quantity    | Integer     | Not Null              |
 
 * `orderId` references `orders` table
 * `productId` references `products` table
