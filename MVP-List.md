@@ -15,3 +15,6 @@
 
 * Logged in users can create an order for purchase history.
 * Logged in users can get all their orders they created.
+
+## 4. Search
+* Users are able to search products 
